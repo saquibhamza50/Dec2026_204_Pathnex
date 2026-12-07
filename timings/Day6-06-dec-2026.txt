@@ -1,0 +1,3 @@
+45 minute: git code 
+
+3 hours: learned about git and practice its commands like clone,push,pull,add,commit,reset,revert,fork,..etc
