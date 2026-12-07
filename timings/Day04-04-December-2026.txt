@@ -1,0 +1,6 @@
+45- Git code
+1 hour - how to create user in amazon linux , how to add user in sudo group
+1 hour - edit ssh file , studied about top,ps,kill,pkilluptime commands
+1 hour - studied about compression 
+half hour - practiced speaking and improving communication skill
+  
