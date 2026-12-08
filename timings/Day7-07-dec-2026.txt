@@ -1,0 +1,3 @@
+45 min- git code
+3 hours - studied about on-premises vs cloud computing ,landing zone , controlling tower , iaas
+,paas,saas,ec2
