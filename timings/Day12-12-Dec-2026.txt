@@ -1,0 +1,2 @@
+1 hour - git code
+3 hour - studied about   Kubernetes architecture, Control Plane, Worker Nodes, API Server, etcd, Scheduler, Controller Manager, Kubelet, Kube-proxy, Pods, Namespaces, and Minikube.
