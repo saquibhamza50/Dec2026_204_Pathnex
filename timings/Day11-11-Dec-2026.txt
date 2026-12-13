@@ -1,0 +1,2 @@
+45 minute - git code
+2 hours - docker ,docker compose,networking,volumes and docker commmands
