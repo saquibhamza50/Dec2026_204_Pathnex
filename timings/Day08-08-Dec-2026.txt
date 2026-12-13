@@ -1,0 +1,4 @@
+30 min : git code 
+1 hour - iam ,its roles ,policies
+1 hour - vpc
+1 hour - route 53 , cloudwatch 
