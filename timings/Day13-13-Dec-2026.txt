@@ -1,0 +1,5 @@
+1:30 hour git code
+
+1 hour learned about eks setup and done practical of eks cluster setup 
+2 hour learned about nodegroups, kubernetes architecture, deploymenets , demoenset,statefulsets,replicasets.
+
